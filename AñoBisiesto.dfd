@@ -1,0 +1,40 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+78
+'este programa es capas de poder elegir que año es un año bisiesto o no lo es'
+4
+1
+28
+'por favor introduce un año'
+5
+1
+1
+a
+6
+1
+1
+v
+7
+a mod 4
+7
+0
+1
+3
+v=0
+4
+1
+25
+'este año no es bisiesto'
+13
+4
+1
+29
+'este año es un año bisiesto'
+13
+1

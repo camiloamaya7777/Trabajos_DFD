@@ -1,0 +1,41 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+117
+'necesitamo ayuda, tenemos un problemas para averiguar que funcion es propia y cual es inpropia, ¿podrias ayudarnos?'
+4
+1
+76
+'por favor introduce primeo el valor del numerador y despues el denominador'
+5
+1
+21
+numerador,denominador
+7
+0
+1
+21
+numerador>denominador
+7
+0
+1
+21
+numerador<denominador
+13
+4
+1
+42
+'muchas gracias, esta funcion es inpropia'
+13
+13
+4
+1
+40
+'muchas gracias, esta funcion es propia'
+13
+1

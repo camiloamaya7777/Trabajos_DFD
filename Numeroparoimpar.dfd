@@ -1,0 +1,40 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+61
+'este programa puede separa los numeros pares de los impares'
+4
+1
+31
+'por favor introduce un numero'
+5
+1
+1
+n
+6
+1
+5
+PaoIm
+7
+n mod 2
+7
+0
+1
+9
+PaoIm = 0
+4
+1
+22
+'este numero es impar'
+13
+4
+1
+20
+'este numero es par'
+13
+1

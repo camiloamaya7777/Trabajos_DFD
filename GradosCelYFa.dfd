@@ -1,0 +1,44 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+55
+'necesitamos pasar grados celsius a grados fahrentheit'
+4
+1
+26
+'introduce grados celsius'
+5
+1
+2
+gc
+6
+1
+2
+fa
+11
+(gc*9/5+32)
+4
+1
+15
+'resultado ',fa
+7
+0
+1
+6
+fa>212
+4
+1
+63
+'aun falta para poder alcansar el punto de abullicion del agua'
+13
+4
+1
+51
+'lograste alcanzar el punto de abullicion del agua'
+13
+1
